@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suraj Kumar Nayak – Product Portfolio</title>
+<meta name="description" content="Product case studies by Suraj Kumar Nayak: UnStill, a consumer wellness app built solo with AI tools, and biometric checkout authentication flows.">
+<style>
+  :root{--ink:#142440;--text:#33373d;--muted:#6b7280;--line:#e5e7eb;--bg:#fbfaf7;--card:#fff;--accent:#2f6f5e;--accent2:#c2410c;--soft:#eef5f2;}
+  *{box-sizing:border-box}
+  body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;color:var(--text);background:var(--bg)}
+  a{color:var(--accent)}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  header{padding:72px 0 40px;border-bottom:1px solid var(--line)}
+  h1{font-family:Georgia,"Times New Roman",serif;color:var(--ink);font-size:40px;line-height:1.15;margin:0 0 12px;font-weight:600}
+  .lede{font-size:19px;max-width:680px;margin:0 0 20px}
+  .links{display:flex;flex-wrap:wrap;gap:10px;font-size:15px}
+  .links a{border:1px solid var(--line);background:var(--card);padding:6px 12px;border-radius:999px;text-decoration:none;color:var(--ink)}
+  nav.toc{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:36px 0 0}
+  nav.toc a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;text-decoration:none;color:var(--text)}
+  nav.toc a:hover{border-color:var(--accent)}
+  nav.toc b{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
+  nav.toc span{font-size:14px;color:var(--muted)}
+  section.case{padding:64px 0 24px;border-bottom:1px solid var(--line)}
+  .kicker{text-transform:uppercase;letter-spacing:.08em;font-size:13px;color:var(--accent);font-weight:600}
+  h2{font-family:Georgia,serif;color:var(--ink);font-size:32px;line-height:1.2;margin:6px 0 14px;font-weight:600}
+  h3{color:var(--ink);font-size:20px;margin:40px 0 8px}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}
+  .facts div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .facts b{display:block;color:var(--ink);font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+  .facts span{font-size:15px}
+  ul{padding-left:20px} li{margin:4px 0}
+  .decision{background:var(--card);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:14px 18px;margin:14px 0}
+  .decision b{color:var(--ink)}
+  figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+  figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+  figure svg{width:100%;height:auto;display:block}
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .shots img{width:100%;border-radius:10px;border:1px solid var(--line);background:var(--soft);aspect-ratio:9/19;object-fit:cover}
+  .todo{background:#fff7d6;border:1px dashed #d4a514;border-radius:8px;padding:10px 14px;font-size:15px;color:#6b5200}
+  .note{font-size:14px;color:var(--muted)}
+  footer{padding:40px 0 64px;font-size:15px;color:var(--muted)}
+  @media (max-width:700px){h1{font-size:31px}h2{font-size:26px}nav.toc,.facts{grid-template-columns:1fr 1fr}.shots{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Suraj Kumar Nayak</h1>
+  <p class="lede">Product manager with ~10 years in product and platform technology. I own products from finding the problem to getting people to use the solution, and I design and prototype the flows myself.</p>
+  <div class="links">
+    <a href="https://linkedin.com/in/skn125/">LinkedIn</a>
+    <a href="mailto:surajkumarnayak25@gmail.com">surajkumarnayak25@gmail.com</a>
+    <a href="https://surajknayak.github.io/unstill/">UnStill (live)</a>
+  </div>
+  <nav class="toc">
+    <a href="#unstill"><b>UnStill</b><span>A consumer movement and wellness app I designed, prototyped and shipped alone with AI tools.</span></a>
+    <a href="#biometric"><b>Biometric checkout authentication</b><span>In-band and out-of-band flows that let shoppers approve card payments with a fingerprint or face.</span></a>
+  </nav>
+</header>
+
+<!-- ============================ CASE STUDY 1 ============================ -->
+<section class="case" id="unstill">
+  <div class="kicker">Case study 1 · Personal product · Live</div>
+  <h2>UnStill: everyday movement for people who sit all day</h2>
+
+  <div class="facts">
+    <div><b>Role</b><span>Solo: product, design, copy, build</span></div>
+    <div><b>Platform</b><span>Offline-first web app (PWA)</span></div>
+    <div><b>Tools</b><span>Stitch, Claude, AI Studio, Antigravity</span></div>
+    <div><b>Status</b><span><a href="https://surajknayak.github.io/unstill/">Live</a> · <a href="https://github.com/surajknayak/unstill">Code</a></span></div>
+  </div>
+
+  <h3>The problem</h3>
+  <p>People who work at a desk know they should move more, but most fitness apps ask for a 30-minute workout, a sign-up and often a subscription. The gap I wanted to close was the 2 to 5 minutes someone actually has between meetings.</p>
+  <div class="todo">Add 1–2 lines on how you found this problem (your own routine, conversations with colleagues, what the people you spoke to said).</div>
+
+  <h3>What I built</h3>
+  <ul>
+    <li><b>One main session a day</b> plus <b>2–5 short movement resets</b> spread through the day.</li>
+    <li>A quick <b>5-point posture check</b>.</li>
+    <li><b>Condition care cards</b> that adjust moves for common issues, with safety checks that remove moves a person shouldn't do.</li>
+    <li>A shareable <b>Daily Boost</b> quote to bring people back the next day.</li>
+  </ul>
+
+  <figure>
+    <div class="shots">
+      <img src="img/unstill-home.png" alt="UnStill home screen with today's session and resets">
+      <img src="img/unstill-posture.png" alt="UnStill 5-point posture check">
+      <img src="img/unstill-care.png" alt="UnStill condition care card with safety guidance">
+    </div>
+    <figcaption>Key screens. I designed them in Stitch and wrote all the on-screen copy.</figcaption>
+  </figure>
+
+  <h3>Key product decisions</h3>
+  <div class="decision"><b>Rules, not an LLM, for personalization and safety.</b> Health guidance needs to be predictable and explainable. Plans, condition adaptations and safety checks are rule-based and run on the device, so every recommendation can be traced and nothing unsafe is generated.</div>
+  <div class="decision"><b>No sign-up wall.</b> Anonymous sign-in lets people start straight away; they can link a Google account later to keep their progress.</div>
+  <div class="decision"><b>Offline-first and zero running cost.</b> Data is cached on the device and syncs when online, so the app works on a train or in a basement meeting room. It runs on free tiers with no paid APIs, so it can stay free.</div>
+  <div class="decision"><b>Privacy by default.</b> Each person's data is scoped to their own account, enforced by database security rules and written down in a security spec before launch.</div>
+
+  <h3>How I worked</h3>
+  <p>I used AI tools at every stage. I designed screens in <b>Stitch</b>, built and iterated with <b>Claude</b>, <b>Google AI Studio</b> and <b>Antigravity</b>, and managed code and deployment on <b>GitHub</b>. I tested the prototype with users before building the full app and changed it based on what they told me.</p>
+  <div class="todo">Add what users said and what you changed because of it (2–3 bullets). This is the part interviewers will ask about most.</div>
+
+  <h3>Results and next steps</h3>
+  <div class="todo">Add any numbers you have: people who tried it, how many came back, sessions per day. If you have none yet, write what you would measure (e.g. day-7 return rate, resets completed per day) and why.</div>
+</section>
+
+<!-- ============================ CASE STUDY 2 ============================ -->
+<section class="case" id="biometric">
+  <div class="kicker">Case study 2 · Enterprise B2B2C · Payments</div>
+  <h2>Biometric authentication for online card payments</h2>
+
+  <div class="facts">
+    <div><b>Role</b><span>Product manager</span></div>
+    <div><b>Users</b><span>4M+ end users</span></div>
+    <div><b>Clients</b><span>8 enterprise clients</span></div>
+    <div><b>Platforms</b><span>iOS, Android, Web</span></div>
+  </div>
+  <p class="note">The flows below are redrawn generically and contain no confidential material.</p>
+
+  <h3>The problem</h3>
+  <p>When an online card payment looks risky, the card's bank asks the shopper to prove it's them, usually with a one-time password sent by SMS. OTPs are slow, get delayed or lost, and are open to phishing. Every extra step at checkout loses some shoppers. Banks wanted stronger security with less friction.</p>
+
+  <h3>What I did</h3>
+  <ul>
+    <li>Designed the <b>in-band and out-of-band authentication flows in Figma</b>, including the fallback paths.</li>
+    <li>Reviewed the prototype with a user group before engineering started the build.</li>
+    <li>Worked with issuing banks and their Access Control Servers (the systems that decide whether to challenge a shopper) to integrate the service.</li>
+    <li>Decided which client requests to take on based on platform fit and long-term value.</li>
+  </ul>
+
+  <h3>Flow 1: in-band (same device)</h3>
+  <p>The shopper confirms the payment with their fingerprint or face on the device they are shopping on, without leaving checkout.</p>
+  <figure>
+    <svg viewBox="0 0 800 150" role="img" aria-label="In-band flow">
+      <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b7280"/></marker></defs>
+      <g font-family="inherit" font-size="13" text-anchor="middle" fill="#142440">
+        <rect x="5" y="30" width="135" height="60" rx="10" fill="#eef5f2" stroke="#2f6f5e"/><text x="72" y="56">Shopper taps</text><text x="72" y="74">Pay</text>
+        <rect x="170" y="30" width="135" height="60" rx="10" fill="#fff" stroke="#9ca3af"/><text x="237" y="56">Bank's server</text><text x="237" y="74">asks for step-up</text>
+        <rect x="335" y="30" width="135" height="60" rx="10" fill="#eef5f2" stroke="#2f6f5e"/><text x="402" y="56">Biometric prompt</text><text x="402" y="74">on same device</text>
+        <rect x="500" y="30" width="135" height="60" rx="10" fill="#fff" stroke="#9ca3af"/><text x="567" y="56">Signed result</text><text x="567" y="74">verified</text>
+        <rect x="665" y="30" width="130" height="60" rx="10" fill="#2f6f5e"/><text x="730" y="65" fill="#fff">Payment approved</text>
+        <path d="M140 60H168" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/><path d="M305 60H333" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/><path d="M470 60H498" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/><path d="M635 60H663" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+        <path d="M402 90V120" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+        <text x="402" y="140" fill="#c2410c" font-size="12">Fallback: biometric unavailable or fails → one-time password</text>
+      </g>
+    </svg>
+    <figcaption>In-band: the whole check happens inside the checkout session.</figcaption>
+  </figure>
+
+  <h3>Flow 2: out-of-band (second device)</h3>
+  <p>The shopper is paying on a laptop. Their bank sends a notification to their phone, and they approve it there with a fingerprint or face. Checkout continues automatically.</p>
+  <figure>
+    <svg viewBox="0 0 800 150" role="img" aria-label="Out-of-band flow">
+      <defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b7280"/></marker></defs>
+      <g font-size="13" text-anchor="middle" fill="#142440">
+        <rect x="5" y="30" width="135" height="60" rx="10" fill="#eef5f2" stroke="#2f6f5e"/><text x="72" y="56">Shopper pays</text><text x="72" y="74">on laptop</text>
+        <rect x="170" y="30" width="135" height="60" rx="10" fill="#fff" stroke="#9ca3af"/><text x="237" y="56">Bank sends push</text><text x="237" y="74">to phone app</text>
+        <rect x="335" y="30" width="135" height="60" rx="10" fill="#eef5f2" stroke="#2f6f5e"/><text x="402" y="56">Approves with</text><text x="402" y="74">fingerprint/face</text>
+        <rect x="500" y="30" width="135" height="60" rx="10" fill="#fff" stroke="#9ca3af"/><text x="567" y="56">Checkout resumes</text><text x="567" y="74">automatically</text>
+        <rect x="665" y="30" width="130" height="60" rx="10" fill="#2f6f5e"/><text x="730" y="65" fill="#fff">Payment approved</text>
+        <path d="M140 60H168" stroke="#6b7280" stroke-width="1.5" marker-end="url(#b)"/><path d="M305 60H333" stroke="#6b7280" stroke-width="1.5" marker-end="url(#b)"/><path d="M470 60H498" stroke="#6b7280" stroke-width="1.5" marker-end="url(#b)"/><path d="M635 60H663" stroke="#6b7280" stroke-width="1.5" marker-end="url(#b)"/>
+        <path d="M237 90V120" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+        <text x="237" y="140" fill="#c2410c" font-size="12">Fallback: no response in time or app not installed → one-time password</text>
+      </g>
+    </svg>
+    <figcaption>Out-of-band: the check happens on a second, trusted device.</figcaption>
+  </figure>
+
+  <h3>Design choices that mattered</h3>
+  <div class="decision"><b>Always a way through.</b> Every flow has a fallback, so a shopper with an old phone or no signal can still pay.</div>
+  <div class="decision"><b>Plain words at the moment of doubt.</b> The prompt tells the shopper which merchant and amount they are approving, so they can spot a payment they didn't make.</div>
+  <div class="todo">Check the two choices above against what you actually designed and edit them. Add what the user-group review changed in the flows.</div>
+
+  <h3>Results</h3>
+  <ul>
+    <li>Scaled to <b>4M+ users across 8 enterprise clients</b> on iOS, Android and Web.</li>
+    <li>Replaced OTP steps with biometric approval, reducing friction at checkout.</li>
+  </ul>
+</section>
+
+<footer>
+  © Suraj Kumar Nayak · <a href="https://linkedin.com/in/skn125/">LinkedIn</a> · <a href="mailto:surajkumarnayak25@gmail.com">Email</a>
+</footer>
+</div>
+</body>
+</html>
