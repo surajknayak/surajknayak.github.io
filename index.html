@@ -56,6 +56,7 @@
   .metric{background:var(--solid);border-radius:24px;padding:26px;min-height:170px;border:1px solid var(--line)}
   .metric strong{display:block;font-size:40px;letter-spacing:-.055em;margin-bottom:12px}
   .metric span{color:var(--muted);font-size:14px}
+  .metrics.three{grid-template-columns:repeat(3,1fr)}
 
   /* experience */
   .experience{display:grid;gap:18px}
@@ -211,7 +212,7 @@
     .menu{display:block}
     .hero{min-height:auto;padding:120px 0 70px}.hero-grid{grid-template-columns:1fr;gap:35px}
     .hero-card{min-height:300px}
-    .metrics,.facts,.owned{grid-template-columns:1fr 1fr}.case-grid{grid-template-columns:1fr}
+    .metrics,.facts,.owned{grid-template-columns:1fr 1fr}.metrics.three{grid-template-columns:1fr}.case-grid{grid-template-columns:1fr}
     .decisions,.decisions.two,.results{grid-template-columns:1fr}
     .dive-head{grid-template-columns:1fr;padding:34px 28px;border-radius:30px}
     .visual{padding:24px 18px}
@@ -224,7 +225,7 @@
     .wrap{padding:0 18px}.nav-inner{padding:0 18px}
     h1{font-size:52px}
     .wrap.hero{padding:110px 18px 60px}
-    .metrics,.facts,.owned{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+    .metrics,.facts,.owned{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.metrics.three{grid-template-columns:1fr}
     .metric{padding:20px;min-height:140px}.metric strong{font-size:30px}
     .job{padding:24px}.job-top{display:block}.date{margin-top:8px}
     .education{grid-template-columns:1fr}
@@ -238,7 +239,7 @@
   <div class="nav-inner">
     <a class="brand" href="#top">Suraj Kumar Nayak</a>
     <div class="nav-links" id="navlinks">
-      <a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#focus">Focus</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <a href="#impact">Impact</a><a href="#build">Build</a><a href="#ai">AI</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
     </div>
     <button class="menu" aria-label="Open navigation" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
   </div>
@@ -258,7 +259,7 @@
           <span class="pill">Wipro · Mastercard</span>
         </div>
         <div class="buttons">
-          <a class="btn btn-primary" href="#focus">See the work</a>
+          <a class="btn btn-primary" href="#build">See the work</a>
           <a class="btn btn-secondary" href="https://www.linkedin.com/in/skn125/" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
       </div>
@@ -294,58 +295,8 @@
     </div>
   </section>
 
-  <!-- ================= EXPERIENCE ================= -->
-  <section id="experience">
-    <div class="wrap">
-      <div class="section-head">
-        <div><div class="section-kicker">Career</div><h2>Experience.</h2></div>
-        <div class="section-intro">From enterprise payments and authentication to lending platforms, with ownership spanning discovery, delivery, partners and production.</div>
-      </div>
-      <div class="experience">
-        <article class="job">
-          <div class="job-top">
-            <div><div class="job-title">Senior Product Manager</div><div class="job-company">Wipro · Client: Mastercard</div></div>
-            <div class="date">Sep 2022 — Present</div>
-          </div>
-          <ul>
-            <li>Scaled Mastercard's API-driven <span class="highlight">3-D Secure (3DS) orchestration platform</span> for e-commerce card payments from 180M to <span class="highlight">250M monthly authentications</span>, generating $1M+ in monthly revenue.</li>
-            <li>Onboarded <span class="highlight">China UnionPay, Jaywan and Cartes Bancaires</span> (4 → 7 card networks) and grew gateway integrations by ~20%, leading scheme and <span class="highlight">EMVCo 3DS 2.3.1</span> certification.</li>
-            <li>Delivered multi-region routing for RBI data localization, cutting India transaction latency by <span class="highlight">70%</span> and lifting availability from 99.95% to <span class="highlight">99.99%</span>.</li>
-            <li>Led data-layer modernization from Oracle to PostgreSQL, owning data validation and reconciliation, cutting database costs by <span class="highlight">60%+</span> with <span class="highlight">zero downtime</span>.</li>
-            <li>Built and scaled Mastercard's Biometric Authentication Service and MFA product (iOS, Android, Web) to <span class="highlight">4M+ users across 8 enterprise clients</span>, integrating with issuing banks and their ACS.</li>
-            <li>Led a 30-person team's delivery across 2 product streams, cutting release cycles from <span class="highlight">8 to 6 weeks</span>; mentored junior PMs.</li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-top">
-            <div><div class="job-title">Senior Consultant</div><div class="job-company">Wipro</div></div>
-            <div class="date">Jun 2022 — Sep 2022</div>
-          </div>
-          <ul>
-            <li>Drove product and GTM strategy across digital banking and credit card businesses in Africa and India using market research, competitive intelligence and customer insights.</li>
-            <li>Built a data-driven market segmentation and prioritization framework across <span class="highlight">6 African countries</span>.</li>
-            <li>Spearheaded credit-card expansion across multiple regions, launching <span class="highlight">8+ digital and offline acquisition channels</span>.</li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-top">
-            <div><div class="job-title">Solutions Consultant II</div><div class="job-company">FICO</div></div>
-            <div class="date">Jun 2017 — May 2022</div>
-          </div>
-          <ul>
-            <li>Designed and scaled API-driven lending platforms across 2 major lines of business, reducing application processing time by <span class="highlight">25%</span>.</li>
-            <li>Scaled solutions across <span class="highlight">1,300+ branches and 20M+ end users</span>.</li>
-            <li>Led enterprise B2B integrations and product discovery across REST APIs, workflow engines and core banking systems; conducted 20+ client demos and 10+ POCs.</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= FOCUS ================= -->
-  <section id="focus">
+  <!-- ================= BUILD ================= -->
+  <section id="build">
     <div class="wrap">
       <div class="section-head">
         <div><div class="section-kicker">What I build</div><h2>Where product meets systems.</h2></div>
@@ -532,8 +483,23 @@
         </div>
       </div>
 
+    </div>
+  </section>
+
+  <!-- ================= AI ================= -->
+  <section id="ai">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="section-kicker">AI in practice</div><h2>Building with AI, not just talking about it.</h2></div>
+        <div class="section-intro">I use AI where it makes me faster, ship real products with it, and keep it out where predictability matters more than flexibility.</div>
+      </div>
+      <div class="metrics three">
+        <div class="metric"><strong>~70%</strong><span><b style="color:var(--text)">Faster PRDs.</b> An LLM assistant handles requirements analysis, edge-case discovery, and PRD, feature and user-story drafting in my day-to-day product work.</span></div>
+        <div class="metric"><strong>Solo</strong><span><b style="color:var(--text)">Shipped a live app.</b> I designed, wrote and built UnStill end to end with Stitch, Claude, Google AI Studio and Antigravity.</span></div>
+        <div class="metric"><strong>Rules</strong><span><b style="color:var(--text)">Knowing where not to use it.</b> UnStill's health guidance is rule-based, not LLM-generated, so every recommendation is predictable and traceable.</span></div>
+      </div>
       <!-- ---------- DEEP DIVE 3: UNSTILL ---------- -->
-      <div class="dive" id="dive-unstill" style="margin-top:80px">
+      <div class="dive" id="dive-unstill" style="margin-top:40px">
         <div class="dive-head green">
           <div>
             <div class="section-kicker">03 · Built with AI · Personal product</div>
