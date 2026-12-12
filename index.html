@@ -232,6 +232,201 @@
     .footer-inner{display:block}.footer-inner div+div{margin-top:8px}
     .big-stat{font-size:58px}
   }
+  /* ===== v2 enhancements ===== */
+  body{overflow-x:hidden}
+  .grad{background:linear-gradient(92deg,#0071e3 0%,#5e5ce6 55%,#bf5af2 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero{position:relative}
+  .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;z-index:-1;animation:float 14s ease-in-out infinite;pointer-events:none}
+  .blob.b1{width:420px;height:420px;background:#cfe3ff;top:8%;right:4%}
+  .blob.b2{width:320px;height:320px;background:#e6dcff;bottom:6%;right:28%;animation-delay:-5s}
+  .blob.b3{width:260px;height:260px;background:#d9f5e3;top:30%;left:-6%;animation-delay:-9s}
+  @keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-24px,18px) scale(1.06)}}
+  .stack{position:relative;height:440px}
+  .stack .hero-card{position:absolute;inset:0 40px 40px 0;min-height:0}
+  .spark{display:block;width:100%;height:80px;margin-top:14px}
+  .float-card{position:absolute;background:rgba(255,255,255,.88);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:22px;padding:16px 20px;box-shadow:0 18px 40px rgba(0,0,0,.08);animation:bob 6s ease-in-out infinite;z-index:2}
+  .float-card b{display:block;font-size:26px;letter-spacing:-.05em;line-height:1.1}
+  .float-card span{font-size:12px;color:var(--muted)}
+  .float-card.f1{right:0;top:46px}
+  .float-card.f2{right:24px;bottom:0;animation-delay:-3s}
+  .float-card .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin:0 8px 4px 0;vertical-align:middle;box-shadow:0 0 0 4px rgba(52,199,89,.18)}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  .trust{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 46px;padding:40px 0 0;color:#86868b;font-size:20px;font-weight:650;letter-spacing:-.03em}
+  .trust small{width:100%;text-align:center;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .hero{flex-direction:column}
+
+  /* bento impact */
+  .bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:180px;gap:14px}
+  .bento .metric{min-height:0;display:flex;flex-direction:column;justify-content:space-between;transition:.25s transform,.25s box-shadow}
+  .bento .metric:hover{transform:translateY(-3px);box-shadow:0 18px 50px rgba(0,0,0,.06)}
+  .bento .hero-metric{grid-column:span 2;grid-row:span 2;background:var(--dark);color:#fff;border:0;position:relative;overflow:hidden}
+  .bento .hero-metric>*{position:relative;z-index:1}
+  .bento .hero-metric strong{font-size:96px;letter-spacing:-.07em;line-height:.95}
+  .bento .hero-metric span{color:#a1a1a6;font-size:16px}
+  .bento .hero-metric .k{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#86868b}
+  .bento .hero-metric svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:50%;z-index:0}
+  .bento .wide{grid-column:span 2}
+  .bento .tint{background:var(--blue-soft);border-color:transparent}
+  .bento .tint-g{background:var(--green-soft);border-color:transparent}
+
+  /* collapsible deep dives */
+  .dive-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s ease}
+  .dive-body>div{overflow:hidden;min-height:0}
+  .dive.open .dive-body{grid-template-rows:1fr}
+  .toggle{margin-top:22px;display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-size:14px;font-weight:600;padding:12px 18px;border-radius:999px;background:rgba(255,255,255,.14);color:inherit}
+  .toggle:hover{filter:brightness(1.1)}
+  .dive-head.blue .toggle,.dive-head.green .toggle{background:rgba(255,255,255,.8)}
+  .toggle i{font-style:normal;transition:transform .3s;display:inline-block}
+  .dive.open .toggle i{transform:rotate(180deg)}
+  .dive{padding-top:28px}
+  .dive[style*="margin-top:80px"]{margin-top:0 !important}
+
+  /* AI band */
+  #ai{background:var(--dark);color:#f5f5f7;border-radius:48px;margin:0 16px}
+  #ai .section-intro{color:#a1a1a6}
+  #ai .section-kicker{color:#2997ff}
+  #ai .metric{background:#2c2c2e;border-color:#3a3a3c}
+  #ai .metric span{color:#a1a1a6}
+  #ai .metric span b{color:#fff !important}
+  #ai .dive-head.green{background:#1f3b2a;color:#f5f5f7}
+  #ai .dive-head.green .section-kicker{color:#30d158}
+  #ai .dive-head.green .toggle{background:rgba(255,255,255,.14)}
+  #ai .fact,#ai .visual,#ai .decisions div{background:#2c2c2e;border-color:#3a3a3c;color:#f5f5f7}
+  #ai .fact small,#ai .legend,#ai .note{color:#a1a1a6}
+  #ai .decisions p{color:#c7c7cc}
+  #ai .btn-secondary{background:#2c2c2e;border-color:#3a3a3c;color:#f5f5f7}
+
+  /* contact */
+  .cta{padding:110px 0 60px}
+  .cta-card{background:linear-gradient(135deg,#0071e3,#5e5ce6 60%,#8e5cf6);color:#fff;border-radius:44px;padding:90px 40px;position:relative;overflow:hidden}
+  .cta-card:before,.cta-card:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.12)}
+  .cta-card:before{width:420px;height:420px;right:-120px;top:-160px}
+  .cta-card:after{width:300px;height:300px;left:-100px;bottom:-140px}
+  .cta-card>*{position:relative;z-index:1}
+  .cta-card .section-kicker{color:rgba(255,255,255,.75)}
+  .cta-card p{color:rgba(255,255,255,.85)}
+  .cta-card .btn-primary{background:#fff;color:#0071e3}
+  .cta-card .btn-secondary{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);color:#fff}
+
+  /* reveal */
+  .rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+  .rv.on{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.blob,.float-card{animation:none}}
+
+  @media(max-width:900px){
+    .stack{height:380px}
+    .bento{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+    .bento .metric{min-height:150px}
+    .bento .hero-metric{min-height:300px}
+    .bento .hero-metric strong{font-size:64px}
+    #ai{margin:0;border-radius:32px}
+    .cta-card{padding:60px 24px;border-radius:32px}
+  }
+  @media(max-width:520px){
+    .stack{height:400px}
+    .stack .hero-card{inset:0 0 70px 0}
+    .float-card{padding:12px 14px}.float-card b{font-size:20px}
+    .float-card.f1{top:auto;bottom:0;right:auto;left:8px}
+    .float-card.f2{right:8px}
+    .trust{font-size:16px;gap:10px 26px}
+    .bento .wide{grid-column:span 2}
+  }
+
+  .count{font-size:inherit !important;color:inherit !important;display:inline !important;margin:0 !important;letter-spacing:inherit !important;font-weight:inherit !important}
+  .toggle.inline{margin-top:0}
+  .float-card.f2{right:auto;left:-26px;bottom:8px}
+  @media(max-width:520px){.float-card.f2{left:auto;right:8px;bottom:0}}
+
+  .stack .hero-card{justify-content:flex-start;gap:22px}
+  .bento .hero-metric{justify-content:flex-start;gap:26px}
+  .bento .hero-metric svg{height:46%}
+
+  .float-card.f1{top:-22px}
+  @media(max-width:520px){.float-card.f1{top:auto}}
+
+  .rev{display:inline-block;margin-top:12px;font-size:13px;font-weight:600;color:var(--blue);background:var(--blue-soft);border-radius:999px;padding:6px 12px;position:relative}
+
+  /* ===== round 3: experience strip groups ===== */
+  .trust{gap:18px 48px;align-items:flex-end}
+  .trust .tg{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .trust .tg small{width:auto}
+  .trust .tg>div{display:flex;gap:34px;flex-wrap:wrap;justify-content:center}
+  .trust .tsep{width:1px;height:46px;background:var(--line)}
+
+  /* ===== impact grouped by product ===== */
+  .impact-grid{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:auto auto;gap:14px}
+  .ig{border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:18px}
+  .ig .k{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+  .ig-num{display:block;font-size:56px;line-height:1;letter-spacing:-.065em;font-weight:700}
+  .ig .cap{display:block;margin-top:8px;font-size:15px}
+  .ig-3ds{grid-row:span 2;background:var(--dark);color:#f5f5f7}
+  .ig-3ds .k,.ig-3ds .cap{color:#a1a1a6}
+  .ig-3ds .ig-num{font-size:76px}
+  .ig-chart{width:100%;height:auto;display:block;margin:-6px 0 0}
+  .ig-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .ig-stats div{background:#2c2c2e;border-radius:16px;padding:14px 16px}
+  .ig-stats b,.ig-row b{display:block;font-size:22px;letter-spacing:-.045em;line-height:1.15}
+  .ig-stats span{display:block;font-size:12.5px;color:#a1a1a6;margin-top:4px;line-height:1.3}
+  .ig-bio{background:var(--blue-soft)}
+  .ig-bio .k{color:var(--blue)}
+  .ig-un{background:var(--green-soft)}
+  .ig-un .k{color:#1f8a3b}
+  .ig .cap{color:var(--body)}
+  .ig-3ds .cap{color:#a1a1a6}
+  .ig-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+  .ig-row div{background:rgba(255,255,255,.7);border-radius:16px;padding:14px 16px}
+  .ig-row span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.3}
+
+  /* ===== round 3: tighter sizing ===== */
+  section{padding:84px 0}
+  h1{font-size:clamp(48px,6.6vw,86px);margin-bottom:22px}
+  .hero-copy{font-size:clamp(18px,1.9vw,23px);line-height:1.3;max-width:640px}
+  .hero{min-height:84vh}
+  h2{font-size:clamp(34px,4.2vw,52px)}
+  .section-head{margin-bottom:32px}
+  .stack{height:400px}
+  .stack .hero-card{padding:28px}
+  .big-stat{font-size:62px}
+  .stat-sub{font-size:16px;max-width:280px}
+  .case{min-height:280px;padding:26px;border-radius:26px}
+  .case h3{font-size:25px}
+  .case-stat{font-size:40px;margin-top:18px}
+  .dive-head{padding:38px 40px;border-radius:32px}
+  .dive-head h2{font-size:clamp(30px,3.6vw,44px)}
+  .dive-head p{font-size:16.5px}
+  .dive-head .stat{font-size:clamp(38px,4.2vw,54px)}
+  .fact{padding:16px 18px;border-radius:18px}
+  .fact span{font-size:15px}
+  .lead{font-size:18px;padding:24px 28px;border-radius:24px}
+  .owned div,.decisions div{padding:20px;border-radius:20px}
+  .decisions b{font-size:17px}
+  .chapter{margin-top:44px}
+  .chapter h3{font-size:clamp(26px,3vw,36px)}
+  .visual{padding:28px;border-radius:24px}
+  .results div{padding:20px;border-radius:20px}
+  .results strong{font-size:30px}
+  .metric{padding:22px;border-radius:22px}
+  .metric strong{font-size:32px}
+  .skill{padding:9px 13px;font-size:13.5px}
+  .cta{padding:84px 0 50px}
+  .cta-card{padding:70px 36px;border-radius:36px}
+  .cta h2{font-size:clamp(30px,3.8vw,46px)}
+
+  @media(max-width:900px){
+    .impact-grid{grid-template-columns:1fr}
+    .ig-3ds{grid-row:auto}
+    .ig-stats{grid-template-columns:1fr 1fr}
+    .ig-3ds .ig-num{font-size:60px}
+    .trust .tsep{display:none}
+  }
+  @media(max-width:520px){
+    .ig{padding:22px;border-radius:24px}
+    h1{font-size:44px}
+    .trust .tg>div{gap:20px}
+  }
+
+  .stat-sub{max-width:340px}
+
 </style>
 </head>
 <body>
@@ -248,11 +443,12 @@
 <main id="top">
   <!-- ================= HERO ================= -->
   <div class="wrap hero">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
     <div class="hero-grid">
       <div>
-        <div class="eyebrow">Senior Product Manager · Payments · Platforms</div>
-        <h1>Building the infrastructure behind better payments.</h1>
-        <div class="hero-copy">About 10 years in product and platform technology. I scale the systems that decide how millions of online card payments are authenticated, and I design and build my own products with AI.</div>
+        <div class="eyebrow">Product Builder · Payments · Platforms</div>
+        <h1>Building the infrastructure behind <span class="grad">better payments.</span></h1>
+        <div class="hero-copy">About a decade in product and platform technology. I build robust and scalable systems that decide how millions of online card payments are authenticated safely, securely and seamlessly.</div>
         <div class="hero-meta">
           <span class="pill">Bengaluru, India</span>
           <span class="pill">IIT Guwahati</span>
@@ -263,34 +459,76 @@
           <a class="btn btn-secondary" href="https://www.linkedin.com/in/skn125/" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
       </div>
-      <div class="hero-card">
-        <div class="card-label">Platform scale</div>
-        <div>
-          <div class="big-from">180M →</div>
-          <div class="big-stat">250M</div>
-          <div class="stat-sub">monthly card authentications on the 3DS platform I scale at Mastercard.</div>
+      <div class="stack rv">
+        <div class="hero-card">
+          <div class="card-label">Platform scale</div>
+          <div>
+            <div class="big-from">180M →</div>
+            <div class="big-stat"><span class="count" data-to="250">250</span>M</div>
+            <div class="stat-sub">Monthly card authentications · 3DS platform</div>
+            <div class="rev">$1M+ monthly revenue</div>
+            <svg class="spark" viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true">
+              <defs><linearGradient id="sg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0071e3" stop-opacity=".25"/><stop offset="1" stop-color="#0071e3" stop-opacity="0"/></linearGradient></defs>
+              <path d="M0 78 C40 74 60 70 90 62 S150 50 180 40 S240 22 296 10 L296 90 L0 90Z" fill="url(#sg)"/>
+              <path d="M0 78 C40 74 60 70 90 62 S150 50 180 40 S240 22 296 10" fill="none" stroke="#0071e3" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
         </div>
-        <div class="card-label">$1M+ monthly revenue · 20 gateways · 7 card networks</div>
+        <div class="float-card f1"><b><span class="dot"></span>99.99%</b><span>platform availability</span></div>
+        <div class="float-card f2"><b>4 → 7</b><span>card networks</span></div>
       </div>
     </div>
+    <div class="trust rv"><div class="tg"><small>Experience across</small><div><span>Mastercard</span><span>Wipro</span><span>FICO</span></div></div><i class="tsep"></i><div class="tg"><small>Foundation</small><div><span>IIT Guwahati</span></div></div></div>
   </div>
 
   <!-- ================= IMPACT ================= -->
   <section id="impact">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head rv">
         <div><div class="section-kicker">At a glance</div><h2>Impact, measured.</h2></div>
         <div class="section-intro">A product career centred on scale, reliability, compliance and measurable outcomes for banks, merchants and shoppers.</div>
       </div>
-      <div class="metrics">
-        <div class="metric"><strong>250M</strong><span>monthly authentications, up from 180M</span></div>
-        <div class="metric"><strong>99.99%</strong><span>platform availability, up from 99.95%</span></div>
-        <div class="metric"><strong>4 → 7</strong><span>card networks supported</span></div>
-        <div class="metric"><strong>4M+</strong><span>users on biometric payment authentication</span></div>
-        <div class="metric"><strong>70%</strong><span>lower transaction latency for India</span></div>
-        <div class="metric"><strong>60%+</strong><span>lower database cost, with zero downtime moving off Oracle</span></div>
-        <div class="metric"><strong>20M+</strong><span>end users on lending platforms at FICO</span></div>
-        <div class="metric"><strong>~70%</strong><span>less PRD drafting time with an LLM assistant</span></div>
+      <div class="impact-grid rv">
+        <div class="ig ig-3ds">
+          <div class="k">3DS orchestration platform · Mastercard</div>
+          <div class="ig-top">
+            <div><strong class="ig-num"><span class="count" data-to="250">250</span>M</strong><span class="cap">monthly card authentications, up from 180M</span></div>
+          </div>
+          <svg class="ig-chart" viewBox="0 -8 600 158" aria-label="Monthly authentications grew from 180M to 250M">
+            <defs><linearGradient id="hg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2997ff" stop-opacity=".32"/><stop offset="1" stop-color="#2997ff" stop-opacity="0"/></linearGradient></defs>
+            <path d="M40 118 C140 112 220 98 300 82 S470 48 560 30 L560 150 L40 150Z" fill="url(#hg)"/>
+            <path d="M40 118 C140 112 220 98 300 82 S470 48 560 30" fill="none" stroke="#2997ff" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="40" cy="118" r="6" fill="#1d1d1f" stroke="#86868b" stroke-width="3"/>
+            <circle cx="560" cy="30" r="7" fill="#2997ff" stroke="#fff" stroke-width="3"/>
+            <text x="40" y="94" text-anchor="start" font-size="19" font-weight="600" fill="#a1a1a6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">180M · when I joined</text>
+            <text x="540" y="22" text-anchor="end" font-size="19" font-weight="700" fill="#fff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">250M · today</text>
+          </svg>
+          <div class="ig-stats">
+            <div><b>$1M+</b><span>monthly revenue</span></div>
+            <div><b>99.99%</b><span>availability, up from 99.95%</span></div>
+            <div><b>4 → 7</b><span>card networks</span></div>
+            <div><b>20</b><span>payment gateways, ~20% more</span></div>
+            <div><b>70%</b><span>lower latency for India</span></div>
+            <div><b>60%+</b><span>lower database cost</span></div>
+            <div><b>0</b><span>downtime moving off Oracle</span></div>
+            <div><b>2.3.1</b><span>EMVCo protocol certified</span></div>
+          </div>
+        </div>
+        <div class="ig ig-bio">
+          <div class="k">Biometric authentication · Mastercard</div>
+          <div><strong class="ig-num"><span class="count" data-to="4">4</span>M+</strong><span class="cap">end users approving card payments with a fingerprint or face</span></div>
+          <div class="ig-row">
+            <div><b>8</b><span>enterprise clients</span></div>
+            <div><b>3</b><span>platforms: iOS, Android, Web</span></div>
+          </div>
+        </div>
+        <div class="ig ig-un">
+          <div class="k">UnStill · built with AI</div>
+          <div class="ig-row">
+            <div><b>Solo</b><span>product, design, copy, build</span></div>
+            <div><b>Live</b><span>offline-first web app</span></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -298,20 +536,20 @@
   <!-- ================= BUILD ================= -->
   <section id="build">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head rv">
         <div><div class="section-kicker">What I build</div><h2>Where product meets systems.</h2></div>
         <div class="section-intro">The common thread across my work: complex infrastructure made dependable, compliant and easier for people to use. Pick a story to go deeper.</div>
       </div>
-      <div class="case-grid">
-        <a class="case" href="#dive-3ds">
+      <div class="case-grid rv">
+        <a class="case" href="#dive-3ds" data-open="dive-3ds">
           <div class="case-number">01 · PAYMENTS · SCALE</div>
           <div><h3>Scaling a 3DS platform at Mastercard.</h3><p>New card networks for new markets, India data localization, and a zero-downtime move off Oracle.</p><div class="case-stat">250M</div><div class="case-link">Read the story ↓</div></div>
         </a>
-        <a class="case blue" href="#dive-bio">
+        <a class="case blue" href="#dive-bio" data-open="dive-bio">
           <div class="case-number">02 · AUTHENTICATION · 0 → 1</div>
           <div><h3>A fingerprint, not a passcode.</h3><p>Biometric approval instead of SMS one-time passwords, across mobile and web, with fallback built in.</p><div class="case-stat">4M+</div><div class="case-link">Read the story ↓</div></div>
         </a>
-        <a class="case green" href="#dive-unstill">
+        <a class="case green" href="#dive-unstill" data-open="dive-unstill">
           <div class="case-number">03 · BUILT WITH AI · 0 → 1</div>
           <div><h3>UnStill, built solo.</h3><p>A movement app for people who sit all day. Product, design, copy and build, done alone with AI tools.</p><div class="case-stat">Live</div><div class="case-link">Read the story ↓</div></div>
         </a>
@@ -319,14 +557,16 @@
 
       <!-- ---------- DEEP DIVE 1: 3DS ---------- -->
       <div class="dive" id="dive-3ds">
-        <div class="dive-head">
+        <div class="rv dive-head">
           <div>
             <div class="section-kicker">01 · Payments · Mastercard</div>
             <h2>Scaling a 3DS authentication platform.</h2>
             <p>The 3-D Secure orchestration platform for e-commerce card payments. It sits between merchants, payment gateways, card networks and banks, and decides how each online card payment is authenticated.</p>
+            <button class="toggle" type="button" aria-expanded="false">Read the full story <i>⌄</i></button>
           </div>
           <div><div class="stat">180M → 250M</div><div class="stat-cap">monthly authentications while I owned it</div></div>
         </div>
+        <div class="dive-body"><div>
         <div class="facts">
           <div class="fact"><small>Role</small><span>Senior Product Manager</span></div>
           <div class="fact"><small>Team</small><span>30: 24 engineers, 3 PMs, 3 leads</span></div>
@@ -425,18 +665,21 @@
           </div>
           <div class="also"><em>Also delivered</em><span class="chip">OReq/ORes operational message support</span><span class="chip">3DS SDK integration and bundling for merchants</span></div>
         </div>
+      </div></div>
       </div>
 
       <!-- ---------- DEEP DIVE 2: BIOMETRIC ---------- -->
       <div class="dive" id="dive-bio" style="margin-top:80px">
-        <div class="dive-head blue">
+        <div class="rv dive-head blue">
           <div>
             <div class="section-kicker">02 · Authentication · Mastercard</div>
             <h2>A fingerprint, not a passcode.</h2>
             <p>When an online card payment looks risky, the bank asks the shopper to prove it's them, usually with an SMS one-time password. OTPs are slow, get lost, and are open to phishing. I built and scaled Mastercard's Biometric Authentication Service and MFA product to replace them.</p>
+            <button class="toggle" type="button" aria-expanded="false">Read the full story <i>⌄</i></button>
           </div>
           <div><div class="stat">4M+</div><div class="stat-cap">end users across 8 enterprise clients</div></div>
         </div>
+        <div class="dive-body"><div>
         <div class="facts">
           <div class="fact"><small>Role</small><span>Product manager</span></div>
           <div class="fact"><small>Users</small><span>4M+ end users</span></div>
@@ -481,6 +724,7 @@
             <div><b>Always a way through.</b><p>Every flow falls back to a one-time password, so a shopper whose biometric check fails, or who doesn't respond in time, can still pay.</p></div>
           </div>
         </div>
+      </div></div>
       </div>
 
     </div>
@@ -489,7 +733,7 @@
   <!-- ================= AI ================= -->
   <section id="ai">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head rv">
         <div><div class="section-kicker">AI in practice</div><h2>Building with AI, not just talking about it.</h2></div>
         <div class="section-intro">I use AI where it makes me faster, ship real products with it, and keep it out where predictability matters more than flexibility.</div>
       </div>
@@ -500,7 +744,7 @@
       </div>
       <!-- ---------- DEEP DIVE 3: UNSTILL ---------- -->
       <div class="dive" id="dive-unstill" style="margin-top:40px">
-        <div class="dive-head green">
+        <div class="rv dive-head green">
           <div>
             <div class="section-kicker">03 · Built with AI · Personal product</div>
             <h2>Move more. Two minutes at a time.</h2>
@@ -508,10 +752,12 @@
             <div class="buttons" style="justify-content:flex-start;margin-top:24px">
               <a class="btn btn-primary" href="https://surajknayak.github.io/unstill/" target="_blank" rel="noopener">Try the live app ↗</a>
               <a class="btn btn-secondary" href="https://github.com/surajknayak/unstill" target="_blank" rel="noopener">View the code ↗</a>
+              <button class="toggle inline" type="button" aria-expanded="false">Read the full story <i>⌄</i></button>
             </div>
           </div>
           <div><div class="stat">Solo</div><div class="stat-cap">product, design, copy and build</div></div>
         </div>
+        <div class="dive-body"><div>
         <div class="facts">
           <div class="fact"><small>Role</small><span>Solo builder</span></div>
           <div class="fact"><small>Platform</small><span>Offline-first web app (PWA)</span></div>
@@ -533,6 +779,7 @@
           <div><b>Privacy by default.</b><p>Each person's data is scoped to their own account and enforced by database security rules.</p></div>
         </div>
         <p class="note">I wrote all the screen copy and tested the prototype with users before building the full app.</p>
+      </div></div>
       </div>
     </div>
   </section>
@@ -540,11 +787,11 @@
   <!-- ================= SKILLS ================= -->
   <section id="skills">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head rv">
         <div><div class="section-kicker">Toolkit</div><h2>Skills &amp; technology.</h2></div>
         <div class="section-intro">A product toolkit comfortable at the intersection of payments, APIs, data, design and engineering.</div>
       </div>
-      <div class="skill-groups">
+      <div class="skill-groups rv">
         <div><h4>Payments</h4><div class="skills"><span class="skill">3-D Secure (3DS)</span><span class="skill">EMVCo 3DS 2.x</span><span class="skill">Card Scheme Certification</span><span class="skill">ISO 8583</span><span class="skill">Payment Gateways &amp; Card Networks</span><span class="skill">Issuer &amp; ACS Integrations</span><span class="skill">Data Localization</span><span class="skill">Biometric &amp; MFA Authentication</span></div></div>
         <div><h4>Product</h4><div class="skills"><span class="skill">Problem Discovery &amp; User Research</span><span class="skill">Prioritization</span><span class="skill">Goals &amp; Success Metrics</span><span class="skill">Flow Design &amp; Prototyping</span><span class="skill">UX Copy</span><span class="skill">Specs &amp; Acceptance Criteria</span><span class="skill">B2B2C Product Ownership</span><span class="skill">Launch &amp; Adoption</span><span class="skill">Privacy, Security &amp; Compliance</span><span class="skill">Mentoring PMs</span></div></div>
         <div><h4>Analytics</h4><div class="skills"><span class="skill">SQL</span><span class="skill">Power BI</span><span class="skill">Domo</span><span class="skill">Tableau</span><span class="skill">Splunk</span><span class="skill">Product &amp; Adoption Metrics</span><span class="skill">Data Analysis</span></div></div>
@@ -553,21 +800,9 @@
     </div>
   </section>
 
-  <!-- ================= EDUCATION ================= -->
-  <section>
-    <div class="wrap">
-      <div class="section-head">
-        <div><div class="section-kicker">Education</div><h2>Foundation.</h2></div>
-      </div>
-      <div class="education">
-        <div><div class="edu-title">Indian Institute of Technology (IIT), Guwahati</div><div class="edu-sub">Bachelor of Technology · Guwahati, India</div></div>
-      </div>
-    </div>
-  </section>
-
   <!-- ================= CONTACT ================= -->
   <section id="contact" class="cta">
-    <div class="wrap">
+    <div class="wrap"><div class="cta-card rv">
       <div class="section-kicker">Let's connect</div>
       <h2>Interested in building products that operate at real-world scale?</h2>
       <p>I'm open to conversations around product leadership, payments, platform infrastructure and financial technology.</p>
@@ -575,7 +810,7 @@
         <a class="btn btn-primary" href="mailto:surajkumarnayak25@gmail.com">Email Suraj</a>
         <a class="btn btn-secondary" href="https://www.linkedin.com/in/skn125/" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
-    </div>
+    </div></div>
   </section>
 </main>
 
@@ -588,6 +823,32 @@
 </footer>
 <script>
   document.querySelectorAll('#navlinks a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('navlinks').classList.remove('open')})});
+  // reveal on scroll
+  (function(){
+    var els=document.querySelectorAll('.rv');
+    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return;}
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');countUp(e.target);io.unobserve(e.target);}})},{threshold:.12});
+    els.forEach(function(e){io.observe(e)});
+  })();
+  // count-up numbers
+  function countUp(root){
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    root.querySelectorAll('.count').forEach(function(el){
+      if(el.dataset.done) return; el.dataset.done=1;
+      var to=+el.dataset.to, t0=null, dur=1400;
+      function step(t){ if(!t0) t0=t; var p=Math.min((t-t0)/dur,1); el.textContent=Math.round(to*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); }
+      requestAnimationFrame(step);
+    });
+  }
+  // collapsible stories
+  function setOpen(d,open){ d.classList.toggle('open',open); var b=d.querySelector('.toggle'); if(b){b.setAttribute('aria-expanded',open); b.firstChild.nodeValue=open?'Close the story ':'Read the full story ';} }
+  document.querySelectorAll('.dive .toggle').forEach(function(b){
+    b.addEventListener('click',function(){ var d=b.closest('.dive'); setOpen(d,!d.classList.contains('open')); });
+  });
+  document.querySelectorAll('[data-open]').forEach(function(a){
+    a.addEventListener('click',function(){ var d=document.getElementById(a.dataset.open); if(d) setOpen(d,true); });
+  });
+
 </script>
 </body>
 </html>
