@@ -539,6 +539,142 @@
   .hv-tip{transform:translate(-50%,calc(-100% - 14px));background:#1d1d1f;color:#fff;font-size:13px;font-weight:650;letter-spacing:-.01em;padding:6px 10px;border-radius:10px;white-space:nowrap;z-index:3}
   .hv-tip small{font-weight:500;color:#a1a1a6;margin-left:4px}
 
+  /* ===== round 8: tighter vertical rhythm ===== */
+  section{padding:64px 0}
+  .section-head{margin-bottom:24px}
+  .hero{min-height:auto}
+  .wrap.hero{padding-top:92px;padding-bottom:8px}
+  .trust{padding-top:28px}
+  #build .dive{padding-top:20px}
+  .dive[style*="margin-top:80px"],.dive[style*="margin-top:40px"]{margin-top:0 !important}
+  .chapter{margin-top:36px}
+  .chapter .intro{margin-bottom:16px}
+  .cta{padding:64px 0 40px}
+  .cta-card{padding:64px 36px}
+  .cta h2{margin-bottom:20px}
+  .cta p{margin-bottom:24px}
+  @media(max-width:900px){section{padding:52px 0}.wrap.hero{padding-top:96px}}
+  .wrap.hero{padding-top:76px}
+  .eyebrow{margin-bottom:12px}
+  h1{margin-bottom:16px;font-size:clamp(44px,min(6.6vw,11.5vh),86px)}
+  .hero .buttons{margin-top:22px}
+  @media(max-width:520px){h1{font-size:44px}.wrap.hero{padding-top:92px}}
+  /* round 8b: heading in between - always three lines, moderate size */
+  h1{font-size:clamp(44px,min(5.4vw,10.5vh),76px);max-width:11em;line-height:.98}
+  .wrap.hero{padding-top:84px}
+  /* keep the availability chip clear of the top bar */
+  .stack .hero-card{top:22px}
+  .float-card.f1{top:0}
+  @media(max-width:520px){.float-card.f1{top:auto}}
+  h1{max-width:none}
+  @media(max-width:520px){.hb{display:none}}
+
+  /* ===== round 9: varied rhythm - wide bands for visuals, compact centred blocks for words ===== */
+  /* wide */
+  .hero-grid{gap:64px}
+  #impact .wrap,#build .wrap{max-width:1320px}
+  /* compact, centred statement headers (Apple) */
+  #build .section-head,#ai .section-head,#skills .section-head{display:block;text-align:center;max-width:780px;margin:0 auto 40px}
+  #build .section-head h2,#ai .section-head h2,#skills .section-head h2{font-size:clamp(34px,4.4vw,56px)}
+  #build .section-head .section-intro,#ai .section-head .section-intro,#skills .section-head .section-intro{max-width:640px;margin:16px auto 0;font-size:17px;line-height:1.5}
+  /* stories: wide cards and visuals, narrower reading text */
+  .chapter .intro{max-width:720px}
+  .lead{max-width:none}
+  /* AI: full-bleed dark band, edge to edge */
+  #ai{margin:0;border-radius:0;padding:96px 0}
+  #ai .wrap{max-width:1200px}
+  #ai .metrics.three{max-width:1080px;margin:0 auto}
+  /* skills: compact and centred */
+  #skills .wrap{max-width:980px}
+  #skills .skill-groups{text-align:center}
+  #skills .skills{justify-content:center}
+  /* contact: wide card */
+  #contact .wrap{max-width:1320px}
+  /* experience strip: compact */
+  .trust{gap:12px 40px}
+  @media(max-width:900px){#ai{padding:64px 0}#build .section-head,#ai .section-head,#skills .section-head{margin-bottom:28px}}
+
+  .dive-head{align-items:center}
+
+  /* ===== round 10: two-line heading that fills its column; chart keeps its size ===== */
+  .wrap.hero{max-width:1440px}
+  .hero-grid{grid-template-columns:minmax(0,1fr) 461px;gap:48px}
+  .hero-grid>div:first-child{container-type:inline-size}
+  h1{white-space:nowrap;font-size:min(84px,calc(100cqi / 10.95));line-height:1;margin-bottom:20px}
+  .hero-copy{font-size:clamp(18px,1.5vw,21px);line-height:1.45;max-width:34em}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+  @media(max-width:600px){h1{white-space:normal;font-size:40px;line-height:1.02}.hb{display:none}.hero-copy{font-size:17px}}
+
+  .wrap.hero,.nav-inner{max-width:1320px}
+
+  /* ===== round 11: skills in context ===== */
+  #skills .wrap{max-width:1320px}
+  #skills .section-head{margin-bottom:36px}
+  .sk-block{background:var(--solid);border:1px solid var(--line);border-radius:28px;padding:30px 30px 24px;margin-top:16px}
+  .sk-label{font-size:12px;font-weight:650;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}
+  .sk-label span{color:var(--blue);margin-right:6px}
+  /* payment flow */
+  .pflow{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;position:relative}
+  .pflow:before{content:"";position:absolute;left:3%;right:3%;top:21px;height:2px;background:repeating-linear-gradient(90deg,#c7d9f7 0 8px,transparent 8px 14px)}
+  .pf-step{position:relative;padding:0 6px;text-align:center}
+  .pf-num{width:42px;height:42px;border-radius:50%;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;background:var(--bg);border:2px solid #c7d9f7;color:var(--blue);position:relative;transition:.2s}
+  .pf-name{font-size:16px;font-weight:650;letter-spacing:-.02em}
+  .pf-role{font-size:12px;color:var(--muted);margin:2px 0 10px}
+  .pf-work{font-size:13px;line-height:1.4;color:var(--body);background:var(--bg);border-radius:14px;padding:10px 12px;transition:.2s}
+  .pf-step:hover .pf-num{background:var(--blue);color:#fff;border-color:var(--blue)}
+  .pf-step:hover .pf-work{background:var(--blue-soft)}
+  .pf-step.me .pf-num{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:0 0 0 6px rgba(0,113,227,.14)}
+  .pf-step.me .pf-name{color:var(--blue)}
+  .pf-step.me .pf-work{background:var(--dark);color:#fff}
+  .pf-foot{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+  .pf-tag{font-size:12.5px;padding:6px 12px;border-radius:999px;background:var(--bg);color:var(--body)}
+  /* workflow */
+  .wflow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  .wf-step{background:var(--bg);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:10px;position:relative}
+  .wf-step:not(:last-child):after{content:"→";position:absolute;right:-12px;top:18px;color:#c7c7cc;font-size:16px;z-index:1}
+  .wf-head i{font-style:normal;font-size:17px;font-weight:650;letter-spacing:-.02em}
+  .wf-step p{margin:0;font-size:13px;line-height:1.45;color:var(--body)}
+  .wf-tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+  .wf-tools span{font-size:11.5px;font-weight:600;padding:5px 9px;border-radius:8px;background:#fff;border:1px solid var(--line)}
+  .wf-step:nth-child(1) .wf-head i{color:#0071e3}.wf-step:nth-child(2) .wf-head i{color:#3a63e8}.wf-step:nth-child(3) .wf-head i{color:#5e5ce6}.wf-step:nth-child(4) .wf-head i{color:#8a52e8}.wf-step:nth-child(5) .wf-head i{color:#1f8a3b}
+  @media(max-width:1000px){
+    .pflow{grid-template-columns:repeat(3,1fr);row-gap:24px}.pflow:before{display:none}
+    .wflow{grid-template-columns:1fr 1fr}.wf-step:after{display:none}
+  }
+  @media(max-width:600px){
+    .sk-block{padding:22px 18px}
+    .pflow{grid-template-columns:1fr;gap:0}
+    .pf-step{display:grid;grid-template-columns:42px 1fr;column-gap:14px;text-align:left;padding:0 0 16px;position:relative}
+    .pf-step:not(:last-child):before{content:"";position:absolute;left:20px;top:44px;bottom:0;width:2px;background:repeating-linear-gradient(180deg,#c7d9f7 0 6px,transparent 6px 11px)}
+    .pf-num{grid-row:span 3;margin:0}
+    .pf-role{margin-bottom:8px}
+    .wflow{grid-template-columns:1fr}
+  }
+
+  .wf-tools span{font-size:11px;padding:4px 8px}
+  .wf-step{gap:12px}
+  .wf-tools{margin-top:6px}
+  .wflow{align-items:stretch}
+  /* round 12: two-level highlighting in the payment flow */
+  .pflow{padding-top:26px}
+  .pf-badge{position:absolute;top:-26px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--blue);color:#fff}
+  .pf-badge.b2{background:var(--dark)}
+  .pf-step.prod .pf-num{background:var(--dark);color:#fff;border-color:var(--dark)}
+  .pf-step.prod .pf-work{background:var(--blue-soft);color:var(--text)}
+  .pf-step.mine .pf-work{background:#f3f7ff;border:1px solid #dbe7fb;position:relative}
+  .pf-step.mine .pf-work:before{content:"✓";position:absolute;top:-9px;right:-6px;width:18px;height:18px;border-radius:50%;background:#fff;border:1px solid #c7d9f7;color:var(--blue);font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .pf-legend{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;margin-top:18px;font-size:12px;color:var(--muted)}
+  .pf-legend span{display:inline-flex;align-items:center;gap:6px}
+  .lg{width:12px;height:12px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-style:normal}
+  .lg1{background:var(--blue)}.lg2{background:var(--dark)}
+  .lg3{width:16px;height:16px;background:#fff;border:1px solid #c7d9f7;color:var(--blue);font-size:9px;font-weight:700}
+  @media(max-width:1000px){.pflow{padding-top:30px;row-gap:40px}}
+  @media(max-width:600px){
+    .pflow{padding-top:0;row-gap:0}
+    .pf-badge{position:static;transform:none;grid-column:2;justify-self:start;margin-bottom:6px;order:-1}
+    .pf-step.me,.pf-step.prod{grid-template-rows:auto}
+  }
+
 </style>
 </head>
 <body>
@@ -559,7 +695,7 @@
     <div class="hero-grid">
       <div>
         <div class="eyebrow">Product Builder · Payments · Platforms</div>
-        <h1>Building the infrastructure behind <span class="grad">better payments.</span></h1>
+        <h1>Building the infrastructure <br class="hb">behind <span class="grad">better payments.</span></h1>
         <div class="hero-copy">About a decade in product and platform technology. I build robust and scalable systems that decide how millions of online card payments are authenticated safely, securely and seamlessly.</div>
         <div class="buttons">
           <a class="btn btn-primary" href="#build">My work</a>
@@ -904,14 +1040,84 @@
   <section id="skills">
     <div class="wrap">
       <div class="section-head rv">
-        <div><div class="section-kicker">Toolkit</div><h2>Skills &amp; technology.</h2></div>
-        <div class="section-intro">A product toolkit comfortable at the intersection of payments, APIs, data, design and engineering.</div>
+        <div><div class="section-kicker">Toolkit</div><h2>Skills, in context.</h2></div>
+        <div class="section-intro">Where I work across an online card payment, and the tools I use at each step of building a product.</div>
       </div>
-      <div class="skill-groups rv">
-        <div><h4>Payments</h4><div class="skills"><span class="skill">3-D Secure (3DS)</span><span class="skill">EMVCo 3DS 2.x</span><span class="skill">Card Scheme Certification</span><span class="skill">ISO 8583</span><span class="skill">Payment Gateways &amp; Card Networks</span><span class="skill">Issuer &amp; ACS Integrations</span><span class="skill">Data Localization</span><span class="skill">Biometric &amp; MFA Authentication</span></div></div>
-        <div><h4>Product</h4><div class="skills"><span class="skill">Problem Discovery &amp; User Research</span><span class="skill">Prioritization</span><span class="skill">Goals &amp; Success Metrics</span><span class="skill">Flow Design &amp; Prototyping</span><span class="skill">UX Copy</span><span class="skill">Specs &amp; Acceptance Criteria</span><span class="skill">B2B2C Product Ownership</span><span class="skill">Launch &amp; Adoption</span><span class="skill">Privacy, Security &amp; Compliance</span><span class="skill">Mentoring PMs</span></div></div>
-        <div><h4>Analytics</h4><div class="skills"><span class="skill">SQL</span><span class="skill">Power BI</span><span class="skill">Domo</span><span class="skill">Tableau</span><span class="skill">Splunk</span><span class="skill">Product &amp; Adoption Metrics</span><span class="skill">Data Analysis</span></div></div>
-        <div><h4>Design, AI &amp; tools</h4><div class="skills"><span class="skill">Figma</span><span class="skill">Google Stitch</span><span class="skill">Claude</span><span class="skill">Google AI Studio</span><span class="skill">Antigravity</span><span class="skill">Firebase</span><span class="skill">GitHub</span><span class="skill">CI/CD</span><span class="skill">JIRA</span><span class="skill">Confluence</span><span class="skill">REST API</span><span class="skill">Postman</span><span class="skill">LLMs</span></div></div>
+
+      <div class="sk-block rv">
+        <div class="sk-label"><span>01</span> Across the payment flow</div>
+        <div class="pflow">
+          <div class="pf-step mine">
+            <div class="pf-num">1</div>
+            <div class="pf-name">Checkout</div>
+            <div class="pf-role">Shopper &amp; merchant</div>
+            <div class="pf-work">3DS SDK integration and bundling for merchant apps</div>
+          </div>
+          <div class="pf-step mine">
+            <div class="pf-num">2</div>
+            <div class="pf-name">Payment gateway</div>
+            <div class="pf-role">Connects merchants</div>
+            <div class="pf-work">20 gateway integrations, ~20% more</div>
+          </div>
+          <div class="pf-step me"><span class="pf-badge">Platform I build &amp; scale</span>
+            <div class="pf-num">3</div>
+            <div class="pf-name">3DS server</div>
+            <div class="pf-role">3DS orchestration</div>
+            <div class="pf-work">EMVCo 3DS 2.3.1 · multi-region routing · OReq/ORes</div>
+          </div>
+          <div class="pf-step mine">
+            <div class="pf-num">4</div>
+            <div class="pf-name">Card network</div>
+            <div class="pf-role">Directory server</div>
+            <div class="pf-work">4 → 7 networks · scheme certification</div>
+          </div>
+          <div class="pf-step prod"><span class="pf-badge b2">Product I built, 0 → 1</span>
+            <div class="pf-num">5</div>
+            <div class="pf-name">Issuing bank</div>
+            <div class="pf-role">Access Control Server</div>
+            <div class="pf-work">Biometric authentication service, integrated with issuers and ACS</div>
+          </div>
+          <div class="pf-step mine">
+            <div class="pf-num">6</div>
+            <div class="pf-name">Authorization</div>
+            <div class="pf-role">ISO 8583</div>
+            <div class="pf-work">3DS data carried into the authorization message</div>
+          </div>
+        </div>
+        <div class="pf-legend"><span><i class="lg lg1"></i>Platform I build &amp; scale</span><span><i class="lg lg2"></i>Product I built</span><span><i class="lg lg3">✓</i>My work at this step</span></div>
+        <div class="pf-foot"><span class="pf-tag">Data localization (RBI)</span><span class="pf-tag">Privacy, security &amp; compliance</span><span class="pf-tag">Fraud vs. friction trade-offs</span></div>
+      </div>
+
+      <div class="sk-block rv">
+        <div class="sk-label"><span>02</span> How I build products</div>
+        <div class="wflow">
+          <div class="wf-step">
+            <div class="wf-head"><i>Discover</i></div>
+            <p>Problem discovery and user research; prototype reviews with user groups</p>
+            <div class="wf-tools"><span>User research</span><span>Prototype testing</span></div>
+          </div>
+          <div class="wf-step">
+            <div class="wf-head"><i>Define</i></div>
+            <p>Goals, success metrics, specs and acceptance criteria, with ~70% faster PRD drafting</p>
+            <div class="wf-tools"><span>Claude</span><span>LLMs</span><span>Confluence</span></div>
+          </div>
+          <div class="wf-step">
+            <div class="wf-head"><i>Design</i></div>
+            <p>Flow design, prototyping and UX copy, validated before engineering starts</p>
+            <div class="wf-tools"><span>Figma</span><span>Google Stitch</span></div>
+          </div>
+          <div class="wf-step">
+            <div class="wf-head"><i>Build &amp; ship</i></div>
+            <p>Delivery across a 30-person team; APIs, releases and launches; building with AI</p>
+            <div class="wf-tools"><span>JIRA</span><span>REST API</span><span>Postman</span><span>GitHub</span><span>Google AI Studio</span><span>Antigravity</span><span>Firebase</span></div>
+          </div>
+          <div class="wf-step">
+            <div class="wf-head"><i>Measure</i></div>
+            <p>Volume, latency, availability and adoption, turned into roadmap priorities</p>
+            <div class="wf-tools"><span>SQL</span><span>Splunk</span><span>Power BI</span><span>Tableau</span><span>Domo</span></div>
+          </div>
+        </div>
+        <div class="pf-foot"><span class="pf-tag">B2B2C product ownership</span><span class="pf-tag">Launch &amp; adoption</span><span class="pf-tag">Mentoring PMs</span></div>
       </div>
     </div>
   </section>
