@@ -742,6 +742,33 @@
 
   .pr .pr-own{font-size:14.5px;font-weight:600;color:var(--text);border-left:3px solid var(--blue);padding:2px 0 2px 12px;margin:-4px 0 16px}
 
+  /* round 15: biometric story */
+  .pr.pr-full{grid-template-columns:1fr;gap:16px}
+  .pr.pr-full .pr-text p{max-width:820px}
+  .pr.pr-full .visual{background:var(--bg);border:0;border-radius:20px;padding:24px}
+  .pr.pr-full .step .phone{box-shadow:none}
+  .bat-v{overflow:hidden;text-overflow:ellipsis}
+  .bio-chain{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}
+  .bio-chain span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600}
+  .bio-chain span.hl{border-color:rgba(0,113,227,.4);color:var(--blue);background:var(--blue-soft)}
+  .bio-chain span.dk{background:var(--dark);color:#fff;border-color:var(--dark)}
+  .bio-chain i{font-style:normal;color:#a1a1a6}
+  .bio-mods{display:flex;justify-content:center;gap:8px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+  .bio-mods span{font-size:12.5px;font-weight:600;color:var(--body);background:#fff;border-radius:10px;padding:6px 12px}
+
+  /* round 16: product page links in story headers */
+  .toggle.ext{margin-left:8px;text-decoration:none;background:transparent;box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+  .toggle.ext:hover{background:rgba(255,255,255,.1);text-decoration:none}
+  .dive-head.blue .toggle.ext,.dive-head.green .toggle.ext{background:transparent;box-shadow:inset 0 0 0 1px rgba(0,113,227,.35);color:var(--blue)}
+  .dive-head.blue .toggle.ext:hover{background:rgba(255,255,255,.6)}
+  @media(max-width:520px){.toggle.ext{margin-left:0;margin-top:10px}}
+
+  .dive-head p+p{margin-top:10px}
+
+  .dive-head p{max-width:680px}
+
+  @media(min-width:901px){.dive-head p.one{white-space:nowrap}}
+
 </style>
 </head>
 <body>
@@ -833,7 +860,7 @@
           <span class="tag t-zero">0 → 1</span>
           <div class="mini-phone">
             <div class="mp-top">Checkout</div>
-            <div class="mp-card"><div class="mp-fp"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="1.6" stroke-linecap="round"><path d="M6.5 8.5a6 6 0 0 1 11 3.3c0 2.2-.3 4.3-1 6.2"/><path d="M9 11.5a3 3 0 0 1 6 .3c0 3-.6 5.6-1.8 8"/><path d="M12 12c0 3.3-.8 6.3-2.4 8.7"/><path d="M5.3 13.5c0 2-.4 3.8-1 5"/><path d="M8.5 4.6A8.5 8.5 0 0 1 20.4 11"/></svg></div><b>Confirm with fingerprint</b><small>Verify to complete payment</small></div>
+            <div class="mp-card"><div class="mp-fp"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="1.6" stroke-linecap="round"><path d="M6.5 8.5a6 6 0 0 1 11 3.3c0 2.2-.3 4.3-1 6.2"/><path d="M9 11.5a3 3 0 0 1 6 .3c0 3-.6 5.6-1.8 8"/><path d="M12 12c0 3.3-.8 6.3-2.4 8.7"/><path d="M5.3 13.5c0 2-.4 3.8-1 5"/><path d="M8.5 4.6A8.5 8.5 0 0 1 20.4 11"/></svg></div><b>Verify with biometrics</b><small>Verify to complete payment</small></div>
             <div class="mp-btn">Verify</div>
           </div>
           <div class="it-title">Biometric authentication for card payments</div>
@@ -895,9 +922,10 @@
         <div class="rv dive-head">
           <div>
             <div class="section-kicker">01 · Payments · Mastercard</div>
-            <h2>Expanding and modernizing a 3DS orchestration platform.</h2>
-            <p>Mastercard's 3-D Secure orchestration platform authenticates online card payments between merchants, payment gateways, card networks and issuing banks. I drove its market expansion, regulatory compliance and platform modernization, on live, revenue-critical traffic.</p>
+            <h2>Expanding and modernizing a 3DS orchestration platform</h2>
+            <p>3-D Secure orchestration platform authenticates online card payments between merchants, payment gateways, card networks and issuing banks.</p><p class="one">Drove market expansion, regulatory compliance and platform modernization.</p>
             <button class="toggle" type="button" aria-expanded="false">Read the full story <i>⌄</i></button>
+            <a class="toggle ext" href="https://developer.mastercard.com/product/3ds-smart-interface/" target="_blank" rel="noopener">Product page ↗</a>
           </div>
           <div><div class="stat">$1M+</div><div class="stat-cap">monthly platform revenue</div></div>
         </div>
@@ -989,55 +1017,102 @@
         <div class="rv dive-head blue">
           <div>
             <div class="section-kicker">02 · Authentication · Mastercard</div>
-            <h2>A fingerprint, not a passcode.</h2>
-            <p>When an online card payment looks risky, the bank asks the shopper to prove it's them, usually with an SMS one-time password. OTPs are slow, get lost, and are open to phishing. I built and scaled Mastercard's Biometric Authentication Service and MFA product to replace them.</p>
+            <h2>Biometric authentication for online <br class="hb">card payments</h2>
+            <p>Biometric Authentication Service lets shoppers approve risky online card payments with a fingerprint, face or iris scan instead of an SMS one-time password or PIN.</p><p>Built 0 → 1, launched on iOS, Android and Web, and scaled to 8 enterprise clients.</p>
             <button class="toggle" type="button" aria-expanded="false">Read the full story <i>⌄</i></button>
+            <a class="toggle ext" href="https://developer.mastercard.com/product/token-authentication-service/" target="_blank" rel="noopener">Product page ↗</a>
           </div>
           <div><div class="stat">4M+</div><div class="stat-cap">end users across 8 enterprise clients</div></div>
         </div>
         <div class="dive-body"><div>
-        <div class="facts">
-          <div class="fact"><small>Role</small><span>Product manager</span></div>
-          <div class="fact"><small>Users</small><span>4M+ end users</span></div>
-          <div class="fact"><small>Clients</small><span>8 enterprise clients</span></div>
-          <div class="fact"><small>Platforms</small><span>iOS, Android, Web</span></div>
-        </div>
+        <div class="cs">
 
-        <div class="chapter" style="margin-top:28px">
-          <div class="visual">
+          <div class="bat">
+            <div><span class="bat-k">Step-up method</span><span class="bat-v"><em>SMS OTP</em> → Biometrics</span></div>
+            <div><span class="bat-k">End users</span><span class="bat-v"><em>0</em> → 4M+</span></div>
+            <div><span class="bat-k">Enterprise clients</span><span class="bat-v"><em>0</em> → 8</span></div>
+            <div><span class="bat-k">Channels</span><span class="bat-v">iOS · Android · Web</span></div>
+          </div>
+
+          <div class="cs-sec">
+            <div class="cs-kick">The challenge</div>
+            <h3 class="cs-h">The extra check at checkout was costing both security and conversion.</h3>
+            <div class="press">
+              <div><b>Slow and unreliable</b><span>SMS one-time passwords arrive late or not at all, right at the moment of payment.</span></div>
+              <div><b>Open to phishing</b><span>A code that can be read out or forwarded can be stolen.</span></div>
+              <div><b>Friction</b><span>Every extra step at checkout loses some shoppers.</span></div>
+              <div class="press-c"><b>The ask</b><span>Issuing banks wanted stronger security with less friction, and a genuine shopper always able to pay.</span></div>
+            </div>
+          </div>
+
+          <div class="cs-sec">
+            <div class="cs-kick">How it was approached</div>
+            <h3 class="cs-h">Three principles behind the work.</h3>
+
+            <div class="pr pr-full">
+              <div class="pr-text">
+                <div class="pr-n">01</div>
+                <h4>Prove the flow before building it.</h4>
+                <p>Two journeys were designed: in-band, where the shopper approves on the same phone they are paying on, and out-of-band, where a push to the phone approves a purchase made on another device. Both were reviewed with users before any build.</p>
+                <p class="pr-own">Designed the in-band and out-of-band authentication flows in Figma and reviewed the prototype with a user group before engineering started.</p>
+              </div>
+              <div class="visual">
             <p class="flow-title">In-band. Same device.</p>
             <div class="flow">
               <div class="step"><div class="phone"><div class="scr"><div class="ck"><p class="bank">CHECKOUT</p><p class="amt">₹2,499.00</p><p class="mer">Example Store</p><div class="alt" style="color:#fff;background:#0071e3;border-radius:8px;padding:8px;margin-top:auto">Pay</div></div></div></div><p>Shopper taps Pay</p></div>
               <span class="arrow">›</span>
               <div class="step"><div class="phone"><div class="scr"><div class="ck"><p class="bank">YOUR BANK</p><p class="msg" style="margin-top:40px">Extra check needed</p><p class="mer" style="margin-top:6px">for this payment</p></div></div></div><p>Bank asks for step-up</p></div>
               <span class="arrow">›</span>
-              <div class="step"><div class="phone"><div class="scr"><div class="ck"><p class="bank">YOUR BANK</p><div class="fp"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="1.6" stroke-linecap="round"><path d="M6.5 8.5a6 6 0 0 1 11 3.3c0 2.2-.3 4.3-1 6.2"/><path d="M9 11.5a3 3 0 0 1 6 .3c0 3-.6 5.6-1.8 8"/><path d="M12 12c0 3.3-.8 6.3-2.4 8.7"/><path d="M5.3 13.5c0 2-.4 3.8-1 5"/><path d="M8.5 4.6A8.5 8.5 0 0 1 20.4 11"/></svg></div><p class="msg">Confirm with fingerprint</p><p class="alt">Use one-time password instead</p></div></div></div><p>Biometric on the same phone</p></div>
+              <div class="step"><div class="phone"><div class="scr"><div class="ck"><p class="bank">YOUR BANK</p><div class="fp"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="1.6" stroke-linecap="round"><path d="M6.5 8.5a6 6 0 0 1 11 3.3c0 2.2-.3 4.3-1 6.2"/><path d="M9 11.5a3 3 0 0 1 6 .3c0 3-.6 5.6-1.8 8"/><path d="M12 12c0 3.3-.8 6.3-2.4 8.7"/><path d="M5.3 13.5c0 2-.4 3.8-1 5"/><path d="M8.5 4.6A8.5 8.5 0 0 1 20.4 11"/></svg></div><p class="msg">Verify with biometrics</p><p class="alt">Use one-time password instead</p></div></div></div><p>Biometric on the same phone</p></div>
               <span class="arrow">›</span>
               <div class="step"><div class="phone"><div class="scr"><div class="ck"><div class="ok">✓</div><p class="msg">Payment approved</p></div></div></div><p>Checkout completes</p></div>
             </div>
             <p class="fallback">Fallback: biometric unavailable or fails → one-time password</p>
           </div>
+            </div>
 
-          <div class="visual" style="margin-top:14px">
+            <div class="pr pr-full">
+              <div class="pr-text">
+                <div class="pr-n">02</div>
+                <h4>Always a way through.</h4>
+                <p>Biometrics should remove friction, never add a dead end. If a check fails, the shopper doesn't respond in time, or the app isn't installed, every flow falls back to a one-time password so the payment can still complete.</p>
+                <p class="pr-own">Defined the fallback paths for both flows, so no genuine shopper is left unable to pay.</p>
+              </div>
+              <div class="visual">
             <p class="flow-title">Out-of-band. Second device.</p>
             <div class="flow">
               <div class="step"><div class="laptop-wrap"><div class="laptop"><div class="lid"><div class="scr"><b>₹2,499.00</b>Example Store</div></div><div class="base"></div></div></div><p>Shopper pays on a laptop</p></div>
               <span class="arrow">›</span>
               <div class="step"><div class="phone"><div class="scr" style="background:#f5f5f7"><div class="ck"><div style="background:#fff;border-radius:12px;padding:10px;margin-top:20px;font-size:11px"><b>Your bank app</b><br>Approve ₹2,499.00 at Example Store?</div></div></div></div><p>Bank sends a push to the phone</p></div>
               <span class="arrow">›</span>
-              <div class="step"><div class="phone"><div class="scr"><div class="ck"><p class="bank">YOUR BANK APP</p><div class="fp"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="1.6" stroke-linecap="round"><path d="M6.5 8.5a6 6 0 0 1 11 3.3c0 2.2-.3 4.3-1 6.2"/><path d="M9 11.5a3 3 0 0 1 6 .3c0 3-.6 5.6-1.8 8"/><path d="M12 12c0 3.3-.8 6.3-2.4 8.7"/><path d="M5.3 13.5c0 2-.4 3.8-1 5"/><path d="M8.5 4.6A8.5 8.5 0 0 1 20.4 11"/></svg></div><p class="msg">Approve with fingerprint</p></div></div></div><p>Approves with fingerprint or face</p></div>
+              <div class="step"><div class="phone"><div class="scr"><div class="ck"><p class="bank">YOUR BANK APP</p><div class="fp"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="1.6" stroke-linecap="round"><path d="M6.5 8.5a6 6 0 0 1 11 3.3c0 2.2-.3 4.3-1 6.2"/><path d="M9 11.5a3 3 0 0 1 6 .3c0 3-.6 5.6-1.8 8"/><path d="M12 12c0 3.3-.8 6.3-2.4 8.7"/><path d="M5.3 13.5c0 2-.4 3.8-1 5"/><path d="M8.5 4.6A8.5 8.5 0 0 1 20.4 11"/></svg></div><p class="msg">Approve with biometrics</p></div></div></div><p>Approves with fingerprint, face or iris</p></div>
               <span class="arrow">›</span>
               <div class="step"><div class="laptop-wrap"><div class="laptop"><div class="lid"><div class="scr"><span style="color:#34c759;font-size:24px">✓</span><b style="font-size:13px">Payment approved</b></div></div><div class="base"></div></div></div><p>Checkout resumes automatically</p></div>
             </div>
             <p class="fallback">Fallback: no response in time or app not installed → one-time password</p>
           </div>
-          <p class="note">Flows redrawn generically. No confidential material.</p>
+            </div>
 
-          <div class="decisions two">
-            <div><b>Designed and validated before build.</b><p>I designed the in-band and out-of-band flows in Figma, including the fallback paths, and reviewed the prototype with a user group before engineering started.</p></div>
-            <div><b>Built with the banks.</b><p>I integrated the service with issuing banks and their Access Control Servers, the systems that decide whether to challenge a shopper.</p></div>
-            <div><b>Scope with intent.</b><p>I made the go/no-go and scope calls, and prioritized client requests by platform fit and long-term value.</p></div>
-            <div><b>Always a way through.</b><p>Every flow falls back to a one-time password, so a shopper whose biometric check fails, or who doesn't respond in time, can still pay.</p></div>
+            <div class="pr">
+              <div class="pr-text">
+                <div class="pr-n">03</div>
+                <h4>Grow through the banks.</h4>
+                <p>Adoption depends on issuing banks and their Access Control Servers, the systems that decide whether to challenge a shopper. Growth came from integrating cleanly with them and keeping the product focused as client requests came in.</p>
+                <p class="pr-own">Integrated the service with issuing banks and their ACS, made the go/no-go and scope calls, and prioritized client requests by platform fit and long-term value.</p>
+                <div class="pr-res"><span><b>4M+</b> end users</span><span><b>8</b> enterprise clients</span><span><b>3</b> platforms</span></div>
+              </div>
+              <div class="pr-vis">
+                <div class="bio-chain">
+                  <span>Shopper</span><i>→</i><span>Merchant checkout</span><i>→</i><span>3DS</span><i>→</i><span class="hl">Issuing bank ACS</span><i>→</i><span class="hl dk">Biometric service</span><i>→</i><span>Shopper's device</span>
+                </div>
+                <div class="bio-mods"><span>Fingerprint</span><span>Face</span><span>Iris</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-out">
+            <div class="cs-kick">The outcome</div>
+            <p>Biometric approval replaced one-time passwords for <b>4M+ end users</b> across <b>8 enterprise clients</b> on <b>iOS, Android and Web</b>, cutting friction at checkout while strengthening security. Flows on this page are redrawn generically.</p>
           </div>
         </div>
       </div></div>
