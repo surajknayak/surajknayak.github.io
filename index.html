@@ -797,7 +797,7 @@
           <a class="btn btn-secondary" href="mailto:surajkumarnayak25@gmail.com">Email</a>
         </div>
       </div>
-      <div class="stack rv">
+      <div class="stack">
         <div class="hero-card">
           <div class="card-label">Platform scale</div>
           <div>
@@ -816,7 +816,7 @@
         <div class="float-card f2"><b>4 → 7</b><span>card networks</span></div>
       </div>
     </div>
-    <div class="trust rv"><div class="tg"><small>Experience across</small><div><span>Mastercard</span><span>Wipro</span><span>FICO</span></div></div><i class="tsep"></i><div class="tg"><small>Foundation</small><div><span>IIT Guwahati</span></div></div></div>
+    <div class="trust"><div class="tg"><small>Experience across</small><div><span>Mastercard</span><span>Wipro</span><span>FICO</span></div></div><i class="tsep"></i><div class="tg"><small>Foundation</small><div><span>IIT Guwahati</span></div></div></div>
   </div>
 
   <!-- ================= IMPACT ================= -->
@@ -1301,6 +1301,8 @@
       requestAnimationFrame(step);
     });
   }
+  // hero numbers count up as soon as the page loads
+  document.querySelectorAll('.stack').forEach(countUp);
   // collapsible stories
   function setOpen(d,open){ d.classList.toggle('open',open); var b=d.querySelector('.toggle'); if(b){b.setAttribute('aria-expanded',open); b.firstChild.nodeValue=open?'Close the story ':'Read the full story ';} }
   document.querySelectorAll('.dive .toggle').forEach(function(b){
